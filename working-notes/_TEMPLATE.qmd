@@ -1,0 +1,25 @@
+---
+# HOW TO ADD A WORKING NOTE
+# 1. Make a new folder inside "working-notes", named with the date and a short slug,
+#    e.g. working-notes/2027-01-15-slave-ship/
+# 2. Copy this file into it and rename the copy to index.qmd
+# 3. Fill in the fields below and write the text underneath.
+# (This file starts with an underscore, so it never appears on the site.)
+
+title: "Title of the note"
+subtitle: "Optional subtitle"
+date: 2027-01-15
+description: "One or two sentences shown in the list of notes."
+categories: [Genealogy]   # topic tags, e.g. Genealogy, Non-Alignment, Memorials
+version: "1.0"
+---
+
+::: {.note-status}
+**Status:** Working note, version 1.0. A hypothesis not yet tested against the archive.
+:::
+
+The text begins here. Footnotes are written like this.^[The footnote text goes here.]
+
+## A section heading
+
+More text.

@@ -1,0 +1,70 @@
+---
+title: "Vladimir Kulić"
+listing:
+  - id: latest-notes
+    contents: working-notes
+    type: default
+    fields: [date, title, description]
+    date-format: "D MMMM YYYY"
+    sort: "date desc"
+    max-items: 3
+    sort-ui: false
+    filter-ui: false
+  - id: latest-publications
+    contents: publications.yml
+    type: table
+    fields: [date, title, subtitle]
+    field-display-names:
+      date: "Year"
+      title: "Title"
+      subtitle: "Details"
+    date-format: "YYYY"
+    sort: "date desc"
+    max-items: 4
+    sort-ui: false
+    filter-ui: false
+  - id: latest-exhibitions
+    contents: exhibitions.yml
+    type: table
+    fields: [date, title, subtitle]
+    field-display-names:
+      date: "Year"
+      title: "Title"
+      subtitle: "Details"
+    date-format: "YYYY"
+    sort: "date desc"
+    max-items: 2
+    sort-ui: false
+    filter-ui: false
+---
+
+Architectural historian. My work examines modern architecture in socialist Yugoslavia, the Cold War, and the networks of the Non-Aligned Movement. With Martino Stierli, I curated *Toward a Concrete Utopia: Architecture in Yugoslavia, 1948–1980* at the Museum of Modern Art in New York. I am Professor of Architecture at Iowa State University. [More about me](about.qmd).
+
+[Draft introduction; to be rewritten.]{.todo}
+
+::: {.home-section}
+## Working Notes
+
+::: {#latest-notes}
+:::
+
+[All working notes →](working-notes.qmd)
+:::
+
+::: {.home-section}
+## Publications
+
+::: {#latest-publications}
+:::
+
+[All publications →](publications.qmd)
+:::
+
+::: {.home-section}
+## Exhibitions
+
+::: {#latest-exhibitions}
+:::
+
+[All exhibitions →](exhibitions.qmd)
+:::

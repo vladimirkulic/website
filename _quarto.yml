@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Vladimir Kulić"
+  site-url: "https://vladimirkulic.com"
+  description: "Architectural historian. Publications, exhibitions, and working notes."
+  favicon: assets/favicon.svg
+  navbar:
+    left:
+      - href: publications.qmd
+        text: Publications
+      - href: exhibitions.qmd
+        text: Exhibitions
+      - href: working-notes.qmd
+        text: Working Notes
+    right:
+      - href: about.qmd
+        text: About
+  page-footer:
+    left: "© Vladimir Kulić"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      - litera
+      - styles.scss
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    title-block-banner: false

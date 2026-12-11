@@ -1,0 +1,49 @@
+# PUBLICATIONS
+# One entry per publication. Newest or oldest order doesn't matter; the page sorts by date.
+#
+#   title:       the title as it should appear
+#   subtitle:    the rest of the citation (authors/editors, venue, publisher)
+#   date:        year-month-day; only the year is shown, so use -01-01 if unknown
+#   categories:  one type (Book, Edited volume, Catalogue, Article, Chapter, Review)
+#                plus any topic tags (Yugoslavia, Non-Alignment, Socialism, Memorials, Genealogy)
+#   path:        a link: DOI, publisher page, or a PDF placed in the "files" folder
+#                (e.g. files/kulic-2021-restitching.pdf). Leave it out if there's nothing to link.
+#   description: optional one- or two-sentence summary
+#
+# THIS LIST IS A STARTING POINT AND NEEDS CHECKING AND COMPLETING.
+
+- title: "The New School in Belgrade and the Rural School for the Philosophy of Architecture"
+  subtitle: "In *Radical Pedagogies*, edited by Beatriz Colomina, Evangelos Kotsioris and Anna-Maria Meister, 173–75. Berlin: Sternberg Press."
+  date: 2022-01-01
+  categories: [Chapter, Yugoslavia]
+
+- title: "Re-Stitching the Architectural History of Socialism"
+  subtitle: "*Fabrications* 31, no. 3: 4–5."
+  date: 2021-06-01
+  categories: [Article, Socialism]
+
+- title: "Second World Postmodernisms: Architecture and Society under Late Socialism"
+  subtitle: "Vladimir Kulić, ed. London: Bloomsbury."
+  date: 2019-01-01
+  categories: [Edited volume, Socialism]
+
+- title: "Toward a Concrete Utopia: Architecture in Yugoslavia, 1948–1980"
+  subtitle: "Martino Stierli and Vladimir Kulić, eds. New York: The Museum of Modern Art."
+  date: 2018-07-01
+  categories: [Catalogue, Yugoslavia]
+  description: "Catalogue of the exhibition at MoMA. Winner of the Richard Schlagman Art Book Award."
+
+- title: "Sanctioning Modernism: Architecture and the Making of Postwar Identities"
+  subtitle: "Vladimir Kulić, Timothy Parker and Monica Penick, eds. Austin: University of Texas Press."
+  date: 2014-01-01
+  categories: [Edited volume]
+
+- title: "Modernism In-Between: The Mediatory Architectures of Socialist Yugoslavia"
+  subtitle: "Vladimir Kulić, Maroje Mrduljaš and Wolfgang Thaler. Berlin: Jovis."
+  date: 2012-06-01
+  categories: [Book, Yugoslavia, Non-Alignment]
+
+- title: "Unfinished Modernisations: Between Utopia and Pragmatism"
+  subtitle: "Maroje Mrduljaš and Vladimir Kulić, eds. Zagreb: UHA/CCA."
+  date: 2012-01-01
+  categories: [Edited volume, Yugoslavia]

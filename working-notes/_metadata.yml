@@ -1,0 +1,12 @@
+# Settings shared by every working note. Individual notes don't need to repeat these.
+author:
+  - name: Vladimir Kulić
+citation:
+  type: article
+  container-title: "Working Notes"
+  publisher: "vladimirkulic.com"
+google-scholar: true
+appendix-cite-as: display
+title-block-categories: true
+license: "CC BY-NC-ND"
+date-format: "D MMMM YYYY"

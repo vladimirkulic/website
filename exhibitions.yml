@@ -1,0 +1,22 @@
+# EXHIBITIONS
+# One entry per exhibition (a touring show can be one entry listing all venues).
+#
+#   title:       exhibition title
+#   subtitle:    curators, venue(s), dates
+#   date:        opening date (year-month-day)
+#   image:       optional installation photograph placed in the "images" folder,
+#                e.g. images/concrete-utopia.jpg (only photos you have the rights to use)
+#   path:        optional link to the venue's page or a page on this site
+#   description: optional short description
+#
+# THIS LIST IS A STARTING POINT AND NEEDS CHECKING AND COMPLETING.
+
+- title: "Prefabricating Solidarity: The IMS System in Angola, Cuba, and Yugoslavia"
+  subtitle: "With Jelica Jovanović, Vesna Pavlović and Fredo Rivera. Museum of African Art, Belgrade (March 2025); Vanderbilt University (September 2025)."
+  date: 2025-03-01
+  categories: [Non-Alignment, Yugoslavia]
+
+- title: "Toward a Concrete Utopia: Architecture in Yugoslavia, 1948–1980"
+  subtitle: "Co-curated with Martino Stierli. The Museum of Modern Art, New York, 15 July 2018 – 13 January 2019."
+  date: 2018-07-15
+  categories: [Yugoslavia]

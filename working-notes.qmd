@@ -1,0 +1,19 @@
+---
+title: "Working Notes"
+listing:
+  contents: working-notes
+  type: default
+  fields: [date, title, subtitle, description, categories]
+  date-format: "D MMMM YYYY"
+  sort: "date desc"
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  feed: true
+---
+
+Working Notes are short texts written while research is under way: hypotheses, provocations, and fragments of larger projects, published before they reach their final scholarly form. Each note is dated and opens with a line stating how settled its argument is. Notes may be revised, and each revision is marked with a new version number.
+
+They may be cited as working papers; a suggested citation appears at the end of each note.
+
+[The first notes are in preparation.]{.todo}

@@ -1,0 +1,15 @@
+---
+title: "Exhibitions"
+listing:
+  contents: exhibitions.yml
+  type: default
+  fields: [image, date, title, subtitle, description, categories]
+  date-format: "YYYY"
+  sort: "date desc"
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  image-placeholder: assets/placeholder.svg
+---
+
+[Installation photographs to be added.]{.todo}
